@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Application and API Penetration Testing | Cyber Connect</title>
+  <meta name="description" content="Scope a web application or API penetration test. See a sample report and find out what to agree before requesting a proposal.">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap bar site-header">
+    <div class="brand-lockup">
+      <a class="brand" href="/" aria-label="Cyber Connect home"><span class="mark" aria-hidden="true">✳</span> Cyber Connect</a>
+      <a class="station-credit" href="/company/"><span>by</span><img src="/station-wordmark-white.svg" width="64" height="15" alt="Station"></a>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#services" class="nav-section">Services</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/providers/">For specialists</a>
+      <a class="button outline" href="#request"><span>Request<span class="nav-proposal-detail"> a proposal</span></span></a>
+    </nav>
+  </header>
+  <main class="wrap guide service-guide" id="main">
+    <p><a href="/#services">All cybersecurity services</a></p>
+    <h1>Web application and API penetration testing</h1>
+    <p class="intro">A customer asks for a recent pentest and gives you a date. Start with what their review needs to cover and when they need the report. That gives the specialist a better brief and your team a chance to plan time for fixes.</p>
+
+    <div class="actions service-actions">
+      <a class="button" href="#request">Request a pentest proposal</a>
+      <a class="text-link" href="#sample">See an example deliverable</a>
+    </div>
+
+    <dl class="service-offer">
+      <div>
+        <dt>What we scope</dt>
+        <dd>A web application, an API, or both. Agree on the authorized systems, environments, and user roles before testing.</dd>
+      </div>
+      <div>
+        <dt>What you receive</dt>
+        <dd>A findings report with impact, recommended fixes, and retest coverage if agreed.</dd>
+      </div>
+    </dl>
+
+    <div class="service-purchase">
+      <section class="guide-section" id="sample">
+        <p class="service-label">Illustrative deliverable</p>
+        <h2>What a finding looks like in the report</h2>
+        <dl class="sample-output">
+          <dt>Scope</dt>
+          <dd>Customer portal and authenticated API. The mobile app is outside the agreed scope.</dd>
+          <dt>Finding and impact</dt>
+          <dd>Former contractors retain access after their work ends. Their accounts can still reach customer records.</dd>
+          <dt>Recommended action</dt>
+          <dd>Revoke access for departed contractors and assign an owner to offboarding.</dd>
+          <dt>Follow-up</dt>
+          <dd>If a retest is part of the agreement, the specialist records whether each agreed finding is fixed, still open, or could not be verified.</dd>
+        </dl>
+      </section>
+      <section class="guide-section service-request" id="request" aria-labelledby="request-title">
+        <h2 id="request-title">Request a pentest proposal</h2>
+        <p>Tell us what you need assessed and when you need the report.</p>
+        <form id="project-form" action="/api/requests" method="post">
+          <p class="preview-note">Local preview. Use sample information. Submissions go to a local inbox.</p>
+          <input id="service" name="service" type="hidden" value="Web application and API pentest">
+          <div class="request-field">
+            <label for="system_type">What needs to be tested?</label>
+            <select id="system_type" name="system_type" data-brief-label="What needs to be tested?" required>
+              <option value="">Select an option</option>
+              <option>Web application</option>
+              <option>API</option>
+              <option>Web application and API</option>
+              <option>Help me decide</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="reason">Why do you need the test?</label>
+            <select id="reason" name="reason" data-brief-label="Why do you need the test?" required>
+              <option value="">Select an option</option>
+              <option>Customer review or contract</option>
+              <option>Upcoming release</option>
+              <option>Scheduled assurance review</option>
+              <option>Another reason</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="deadline">Report needed by (optional)</label>
+            <input id="deadline" name="deadline" type="date" data-brief-label="Report needed by">
+          </div>
+          <div class="request-field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="request-field">
+            <label for="brief">Anything else we should know? (optional)</label>
+            <textarea id="brief" name="brief" rows="3" maxlength="700" aria-describedby="brief-help"></textarea>
+            <p class="field-help" id="brief-help">Include a short description of the application or any reporting requirements. Leave out credentials, test targets, and personal data about others. <a href="/privacy/">How we use your information</a></p>
+          </div>
+          <p class="request-accountability">Cyber Connect clarifies your brief. Before you commit, your proposal identifies who you contract with, who reviews delivery, and who handles changes. <a href="/company/#project-arrangement">Who does what</a></p>
+          <button class="button" type="submit">Request a proposal</button>
+          <noscript><p class="field-help">Enable JavaScript to send this preview form.</p></noscript>
+          <p id="status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="guide-section">
+      <h2>Agree the scope before booking a test</h2>
+      <p>In a penetration test, an independent specialist assesses authorized systems within agreed boundaries. For a web app or API, agree which apps and environments are in scope, what user roles the test should cover, and when testing can take place.</p>
+      <p>Ask what the quote includes. If your customer needs evidence of fixes, agree the retest scope and timing before booking.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>Who does what</h2>
+      <p>Cyber Connect is a project by Station. We scope the work with you and propose the specialist. Your proposal identifies the company you contract with and who handles changes or concerns.</p>
+      <p>The independent specialist leads the test and writes the report. Your team confirms authorization and reviews the findings. The proposal states who reviews the deliverables and what counts as completion.</p>
+      <a class="button" href="#request">Request a pentest proposal</a>
+    </section>
+    <section class="guide-section" aria-labelledby="vendor-guide-title">
+      <h2 id="vendor-guide-title">Research vendors</h2>
+      <p>Use the directory to see what firms and software providers offer and check the original sources.</p>
+      <a class="text-link" href="/vendors/?category=assurance&amp;kind=service">Browse security testing firms</a>
+    </section>
+    <nav aria-label="Related services">
+      <a href="/services/security-questionnaire-support/">Security questionnaire support</a>
+      <a href="/services/identity-access-management/">IAM architecture</a>
+      <a href="/services/iso-27001-readiness/">ISO 27001 readiness</a>
+    </nav>
+  </main>
+  <footer class="wrap bar">
+    <span>Cyber Connect is a project by Station.</span>
+    <nav aria-label="Footer"><a href="/company/">Company</a><a href="/privacy/">Privacy</a></nav>
+  </footer>
+</body>
+</html>

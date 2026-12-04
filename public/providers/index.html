@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work with Cyber Connect | Provider application</title>
+  <meta name="description" content="Apply to quote on scoped cybersecurity projects as an independent specialist or firm. See how Cyber Connect reviews applications and matches providers to briefs.">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="wrap bar site-header">
+  <div class="brand-lockup">
+    <a class="brand" href="/" aria-label="Cyber Connect home"><span class="mark" aria-hidden="true">✳</span> Cyber Connect</a>
+    <a class="station-credit" href="/company/"><span>by</span><img src="/station-wordmark-white.svg" width="64" height="15" alt="Station"></a>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#services">Services</a>
+    <a href="/vendors/">Vendors</a>
+    <a href="/providers/" aria-current="page">For specialists</a>
+    <a class="button outline" href="/#request"><span>Request<span class="nav-proposal-detail"> a proposal</span></span></a>
+  </nav>
+</header>
+<main class="wrap guide service-guide" id="main-content">
+  <h1>Quote on cybersecurity projects</h1>
+  <p class="intro">Tell us what you deliver as an independent cybersecurity specialist or firm. When a project fits, we’ll share a brief with the scope, deliverables, and timing so you can decide whether to quote.</p>
+  <a class="button" href="#apply">Start your application</a>
+  <div class="service-purchase">
+    <section class="guide-section" aria-labelledby="process-title">
+      <h2 id="process-title">What happens after you apply</h2>
+      <ol>
+        <li>We review your profile, the work you want to take on, and an example of a comparable project.</li>
+        <li>If we need more detail, we may ask for a relevant credential, a reference, or a redacted work sample.</li>
+        <li>When a buyer’s project fits your expertise, we check your availability for that brief before inviting you to quote.</li>
+      </ol>
+      <p>We use the same checks whether you came through LinkedIn, a referral, or the website.</p>
+    </section>
+    <section class="guide-section service-request" id="apply" aria-labelledby="application-title">
+      <h2 id="application-title">Apply as a provider</h2>
+      <p>Have a LinkedIn profile or company website and a short project example ready. We’ll ask about availability when a brief fits.</p>
+      <form id="project-form" action="/api/provider-applications" method="post">
+        <p class="preview-note">Local preview. Use sample information. Applications go to a local inbox.</p>
+        <input type="hidden" name="service" value="Provider application">
+        <div class="request-field">
+          <label for="provider-name">Your name or firm name</label>
+          <input id="provider-name" name="provider_name" required maxlength="120" data-brief-label="Provider name" data-review-value="Example Security Studio">
+        </div>
+        <div class="request-field">
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+        </div>
+        <div class="request-field">
+          <label for="provider-type">How do you work?</label>
+          <select id="provider-type" name="provider_type" required data-brief-label="Provider type">
+            <option value="">Select an option</option><option>Independent specialist</option><option>Firm</option>
+          </select>
+        </div>
+        <div class="request-field">
+          <label for="expertise">Main area of expertise</label>
+          <select id="expertise" name="expertise" required data-brief-label="Main expertise">
+            <option value="">Select a practice area</option>
+            <option>Security assurance and testing</option>
+            <option>Identity and access management</option>
+            <option>Compliance and audit</option>
+            <option>Cloud and infrastructure security</option>
+            <option>Application and product security</option>
+            <option>Exposure and vulnerability management</option>
+            <option>Detection and incident response</option>
+            <option>Resilience and recovery</option>
+            <option>Security leadership and workforce</option>
+            <option>Data protection and privacy engineering</option>
+            <option>Other cybersecurity services</option>
+          </select>
+        </div>
+        <div class="request-field">
+          <label for="profile">LinkedIn profile or company website</label>
+          <input id="profile" name="profile" type="url" required maxlength="350" placeholder="https://" data-brief-label="Profile or website" data-review-value="https://example.com">
+        </div>
+        <div class="request-field">
+          <label for="referral">Who referred you? (optional)</label>
+          <input id="referral" name="referral" maxlength="120" data-brief-label="Referral" data-review-value="" aria-describedby="referral-help">
+          <p class="field-help" id="referral-help">Share a name only if the person is happy to be mentioned.</p>
+        </div>
+        <div class="request-field">
+          <label for="brief">Tell us about one relevant project</label>
+          <textarea id="brief" name="brief" required rows="3" maxlength="700" aria-describedby="brief-help"></textarea>
+          <p class="field-help" id="brief-help">Summarize your role and what you delivered. Leave out client names, sensitive findings, and contact details for references. <a href="/privacy/">How we use your information</a></p>
+        </div>
+        <button class="button" type="submit">Send application</button>
+        <noscript><p class="field-help">Enable JavaScript to send this preview form.</p></noscript>
+        <p id="status" role="status" tabindex="-1"></p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer class="wrap bar"><span>Cyber Connect is a project by Station.</span><nav aria-label="Footer"><a href="/company/">Company</a><a href="/privacy/">Privacy</a></nav></footer>
+</body>
+</html>

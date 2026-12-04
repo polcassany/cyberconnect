@@ -1,0 +1,181 @@
+[
+  [
+    "Penetration testing",
+    "Commission an authorized test of a web app, API, mobile app, or infrastructure before a launch or customer review.",
+    "A findings report with remediation priorities and separately agreed retest coverage."
+  ],
+  [
+    "Identity and access management",
+    "Design how employees, contractors, and admins get access. Request architecture, access reviews, or help rolling out SSO, MFA, or privileged access controls.",
+    "A target architecture and rollout plan, or an access review with prioritized changes."
+  ],
+  [
+    "ISO 27001 readiness",
+    "Request a gap assessment, implementation support, or an internal audit. A separate certification body conducts the certification audit.",
+    "A readiness report, an action plan, or internal audit findings, depending on scope."
+  ],
+  [
+    "Compliance and audit readiness",
+    "Get help preparing for SOC 2, collecting audit evidence, or developing security policies.",
+    "An evidence checklist, control ownership map, or policy set."
+  ],
+  [
+    "Cloud and infrastructure security",
+    "Review an AWS, Azure, Google Cloud, or Microsoft 365 environment before a rollout or after a migration.",
+    "Prioritized configuration findings and a hardening plan."
+  ],
+  [
+    "Application and product security",
+    "Review a new design, assess a release, or improve security checks in the development pipeline.",
+    "A threat model, design review, or developer-ready remediation backlog."
+  ],
+  [
+    "Vulnerability management",
+    "Turn existing scanner findings into work the team can assign and track.",
+    "A prioritized backlog with owners, remediation targets, and a process for verifying fixes."
+  ],
+  [
+    "Security operations and incident preparedness",
+    "Review logging and alert coverage, run a tabletop exercise, or prepare a response and recovery plan.",
+    "A coverage assessment, incident playbook, or exercise report with follow-up actions."
+  ],
+  [
+    "Security leadership and risk",
+    "Bring in a fractional security lead, review vendors, or build a security roadmap.",
+    "A prioritized roadmap, risk register, or vendor assessment."
+  ],
+  [
+    "Training and awareness",
+    "Run a security workshop for developers, employees, or leadership.",
+    "A workshop scoped to the audience, with materials and practical follow-up actions."
+  ],
+  [
+    "Other or not sure yet",
+    "Tell us what you’re trying to get done and when. We’ll review your request and help define the right service."
+  ],
+  [
+    "Web application and API pentest",
+    "Assess a release and receive prioritized findings."
+  ],
+  [
+    "Infrastructure penetration test",
+    "Assess an agreed network boundary and document remediation priorities."
+  ],
+  [
+    "Remediation retest",
+    "Verify previously reported fixes against the original scope."
+  ],
+  [
+    "IAM architecture",
+    "Map identities, roles, approvals, and a phased rollout."
+  ],
+  [
+    "SSO and MFA rollout",
+    "Pilot sign-in controls and document exceptions and handover."
+  ],
+  [
+    "Privileged access review",
+    "Identify sensitive entitlements and assign owners to access decisions."
+  ],
+  [
+    "ISO 27001 gap assessment",
+    "Identify missing evidence and prioritize readiness work."
+  ],
+  [
+    "ISO 27001 implementation",
+    "Build the risk register, control ownership, and evidence routines."
+  ],
+  [
+    "Find an ISO 27001 internal auditor",
+    "Source an objective auditor for a defined ISMS scope."
+  ],
+  [
+    "Find a certification body",
+    "Seek proposals from independent certification bodies for the formal audit."
+  ],
+  [
+    "ISO 27001 audit findings remediation",
+    "Assign corrective actions and gather evidence for follow-up."
+  ],
+  [
+    "SOC 2 readiness assessment",
+    "Review control evidence and plan work ahead of an independent examination."
+  ],
+  [
+    "Cloud posture assessment",
+    "Review a cloud environment and receive a hardening backlog."
+  ],
+  [
+    "Network segmentation design",
+    "Define trust boundaries and a migration plan."
+  ],
+  [
+    "Endpoint hardening review",
+    "Compare device settings against an agreed baseline."
+  ],
+  [
+    "Threat modeling workshop",
+    "Map a product design and prioritize safeguards."
+  ],
+  [
+    "Secure design review",
+    "Review a planned release and document design changes."
+  ],
+  [
+    "Development pipeline security review",
+    "Identify gaps in build controls and dependency checks."
+  ],
+  [
+    "Vulnerability program design",
+    "Define asset coverage, owners, and remediation targets."
+  ],
+  [
+    "Vulnerability backlog triage",
+    "Prioritize existing findings by exposure and business impact."
+  ],
+  [
+    "Detection coverage review",
+    "Map available logs to investigation needs."
+  ],
+  [
+    "Incident response planning",
+    "Define escalation contacts, decisions, and response playbooks."
+  ],
+  [
+    "Incident tabletop exercise",
+    "Rehearse a scenario and capture gaps in the response plan."
+  ],
+  [
+    "Recovery readiness assessment",
+    "Review recovery objectives and dependencies."
+  ],
+  [
+    "Backup restoration exercise",
+    "Plan a scoped restore and record recovery evidence."
+  ],
+  [
+    "Fractional security leadership",
+    "Define leadership capacity, priorities, and reporting cadence."
+  ],
+  [
+    "Third-party risk review",
+    "Assess supplier evidence and record outstanding risks."
+  ],
+  [
+    "Security awareness workshop",
+    "Tailor a workshop to employee roles and common decisions."
+  ],
+  [
+    "Data flow mapping",
+    "Document where sensitive data moves and who has access."
+  ],
+  [
+    "Retention and deletion design",
+    "Translate retention rules into technical workflows and ownership."
+  ],
+  [
+    "Customer security questionnaire support",
+    "Map customer security questions to existing evidence and identify unanswered items.",
+    "An evidence map and prioritized list of open questions."
+  ]
+]

@@ -1,0 +1,2385 @@
+{
+  "categories": {
+    "assurance": "Security testing",
+    "network": "Network, edge & zero trust",
+    "endpoint": "Endpoint security",
+    "identity": "Identity & access",
+    "compliance": "Compliance & certification",
+    "cloud": "Cloud & AI security",
+    "appsec": "Application security",
+    "vulnerability": "Vulnerability management",
+    "operations": "Security operations",
+    "privacy": "Privacy & data protection",
+    "data-security": "Data & email security",
+    "recovery": "Backup & recovery",
+    "staffing": "Cybersecurity staffing",
+    "industrial": "Industrial & OT security",
+    "managed": "Managed security & advisory"
+  },
+  "regions": {
+    "europe": "Europe",
+    "north-america": "North America",
+    "asia-pacific": "Asia Pacific",
+    "middle-east": "Middle East"
+  },
+  "vendors": [
+    {
+      "id": "1password",
+      "name": "1Password",
+      "domain": "1password.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "Canada",
+      "offering": "Software",
+      "description": "Enterprise Password Management & Extended Access Management.",
+      "source": "https://1password.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "7ai",
+      "name": "7AI",
+      "domain": "7ai.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Agentic security operations software for alert investigation and triage.",
+      "source": "https://7ai.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "abnormal-ai",
+      "name": "Abnormal AI",
+      "domain": "abnormal.ai",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Behavioral AI Email Security (BEC & Phishing Defense).",
+      "source": "https://abnormal.ai/",
+      "locationSource": ""
+    },
+    {
+      "id": "accenture-security",
+      "name": "Accenture Security",
+      "domain": "accenture.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Ireland",
+      "offering": "Managed services & advisory",
+      "description": "Cyber Strategy, Managed XDR, Cloud Transformation, IR.",
+      "source": "https://www.accenture.com/us-en/services/security",
+      "locationSource": ""
+    },
+    {
+      "id": "advenica",
+      "name": "Advenica",
+      "domain": "advenica.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Sweden",
+      "offering": "Software",
+      "description": "High-Assurance Data Diodes & Cross-Domain Encryption.",
+      "source": "https://advenica.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ahnlab",
+      "name": "AhnLab",
+      "domain": "ahnlab.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "South Korea",
+      "offering": "Software",
+      "description": "V3 Endpoint Security, AhnLab EDR.",
+      "source": "https://ahnlab.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "akamai-technologies",
+      "name": "Akamai Technologies",
+      "domain": "akamai.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network",
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Prolexic DDoS, App & API Protector, Guardicore Microsegmentation.",
+      "source": "https://akamai.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "aqua-security",
+      "name": "Aqua Security",
+      "domain": "aquasec.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Cloud-Native & Container Security, Kubernetes Runtime.",
+      "source": "https://aquasec.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "arctic-wolf",
+      "name": "Arctic Wolf",
+      "domain": "arcticwolf.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States / Canada",
+      "offering": "Managed services & advisory",
+      "description": "Aurora Platform, Concierge Security Team (MDR/IR).",
+      "source": "https://arcticwolf.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "armis",
+      "name": "Armis",
+      "domain": "armis.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "Cyber Exposure Management for Unmanaged IoT/OT/Medical Devices.",
+      "source": "https://armis.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "bae-systems",
+      "name": "BAE Systems",
+      "domain": "baesystems.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Cybersecurity and managed defense services for critical and regulated organizations.",
+      "source": "https://baesystems.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "beyondtrust",
+      "name": "BeyondTrust",
+      "domain": "beyondtrust.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Privileged Remote Access, Endpoint Privilege Management.",
+      "source": "https://beyondtrust.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "bitdefender",
+      "name": "Bitdefender",
+      "domain": "bitdefender.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Romania",
+      "offering": "Software",
+      "description": "GravityZone EPP/EDR/XDR.",
+      "source": "https://bitdefender.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "black-duck",
+      "name": "Black Duck",
+      "domain": "blackduck.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Software composition analysis, open-source risk management, and application security testing.",
+      "source": "https://blackduck.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "bsi",
+      "name": "BSI",
+      "domain": "bsigroup.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "compliance"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Certification body",
+      "description": "Provides ISO/IEC 27001 certification services for information security management systems.",
+      "source": "https://www.bsigroup.com/en-GB/products-and-services/standards/iso-iec-27001-information-security-management-system/",
+      "locationSource": ""
+    },
+    {
+      "id": "bt-security",
+      "name": "BT Security",
+      "domain": "bt.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Managed cybersecurity services and secure connectivity for organizations.",
+      "source": "https://business.bt.com/cyber-security/",
+      "locationSource": ""
+    },
+    {
+      "id": "bugcrowd",
+      "name": "Bugcrowd",
+      "domain": "bugcrowd.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Marketplace & security services",
+      "description": "Crowdsourced Penetration Testing & Bug Bounty.",
+      "source": "https://bugcrowd.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini",
+      "domain": "capgemini.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Managed services & advisory",
+      "description": "Global Cyber Defense Centers, Identity & Cloud Security.",
+      "source": "https://capgemini.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cato-networks",
+      "name": "Cato Networks",
+      "domain": "catonetworks.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Cato SASE Cloud, FWaaS, Global SD-WAN.",
+      "source": "https://catonetworks.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "check-point-software",
+      "name": "Check Point Software",
+      "domain": "checkpoint.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Quantum NGFW, Harmony SASE.",
+      "source": "https://checkpoint.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "checkmarx",
+      "name": "Checkmarx",
+      "domain": "checkmarx.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "appsec"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Checkmarx One (AppSec, API Security, AI Code Review).",
+      "source": "https://checkmarx.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cisco-security",
+      "name": "Cisco Security",
+      "domain": "cisco.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Cisco Secure Firewall, Cisco Secure Access (SSE).",
+      "source": "https://www.cisco.com/site/us/en/products/security/index.html",
+      "locationSource": ""
+    },
+    {
+      "id": "claroty",
+      "name": "Claroty",
+      "domain": "claroty.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "Industrial Cybersecurity (xDome, Continuous Threat Detection).",
+      "source": "https://claroty.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "domain": "cloudflare.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network",
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Cloudflare One (SASE), WAF, DDoS Mitigation, Bot Management.",
+      "source": "https://cloudflare.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cohesity",
+      "name": "Cohesity",
+      "domain": "cohesity.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security",
+        "recovery"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "AI-Powered Data Security & Cyber Recovery.",
+      "source": "https://cohesity.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "corelight",
+      "name": "Corelight",
+      "domain": "corelight.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Open-Source Zeek-based Network Detection & Response.",
+      "source": "https://corelight.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cqure",
+      "name": "Cqure",
+      "domain": "cqure.nl",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "staffing",
+        "privacy"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Netherlands",
+      "offering": "Specialist sourcing",
+      "description": "Sources cybersecurity and privacy professionals for permanent roles and interim assignments.",
+      "source": "https://cqure.nl/",
+      "locationSource": ""
+    },
+    {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "domain": "crowdstrike.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Falcon Insight XDR, Endpoint Protection, Threat Hunting.",
+      "source": "https://crowdstrike.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cyberark",
+      "name": "CyberArk",
+      "domain": "cyberark.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america",
+        "middle-east"
+      ],
+      "locations": "United States / Israel",
+      "offering": "Software",
+      "description": "Privileged access management, secrets management, and machine identity protection from a Palo Alto Networks company.",
+      "source": "https://cyberark.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "cybercx",
+      "name": "CyberCX",
+      "domain": "cybercx.com.au",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "Australia",
+      "offering": "Consulting & managed services",
+      "description": "Provides incident response, digital forensics, and managed detection and response services.",
+      "source": "https://cybercx.com.au/",
+      "locationSource": ""
+    },
+    {
+      "id": "cyera",
+      "name": "Cyera",
+      "domain": "cyera.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "AI-Native Data Security Posture Management (DSPM).",
+      "source": "https://cyera.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "darktrace",
+      "name": "Darktrace",
+      "domain": "darktrace.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Software",
+      "description": "Self-Learning AI Network, Email, and Cloud Detection.",
+      "source": "https://darktrace.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog",
+      "domain": "datadoghq.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Cloud SIEM, Cloud Security Management (CSM).",
+      "source": "https://datadoghq.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "delinea",
+      "name": "Delinea",
+      "domain": "delinea.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Secret Server, Cloud PAM.",
+      "source": "https://delinea.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "deloitte-cyber",
+      "name": "Deloitte Cyber",
+      "domain": "deloitte.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Cyber Risk Advisory, Managed Extended Detection & Response.",
+      "source": "https://deloitte.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "deutsche-telekom-security",
+      "name": "Deutsche Telekom Security",
+      "domain": "telekom.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Germany",
+      "offering": "Managed services & advisory",
+      "description": "European SOC Operations, Sovereign Cloud Security.",
+      "source": "https://telekom.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "dragos",
+      "name": "Dragos",
+      "domain": "dragos.com",
+      "kinds": [
+        "software",
+        "service"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "Hanover, United States",
+      "offering": "Software & specialist services",
+      "description": "Provides monitoring software, threat intelligence, and specialist services for industrial environments.",
+      "source": "https://www.dragos.com/about",
+      "locationSource": ""
+    },
+    {
+      "id": "esentire",
+      "name": "eSentire",
+      "domain": "esentire.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "Canada",
+      "offering": "Managed services & advisory",
+      "description": "24/7 Multi-Signal MDR, Digital Forensics & IR.",
+      "source": "https://esentire.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "eset",
+      "name": "ESET",
+      "domain": "eset.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Slovakia",
+      "offering": "Software",
+      "description": "ESET PROTECT, Endpoint Detection & Response.",
+      "source": "https://eset.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "exabeam",
+      "name": "Exabeam",
+      "domain": "exabeam.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "New-Scale Security Operations (UEBA & SIEM).",
+      "source": "https://exabeam.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "exaforce",
+      "name": "Exaforce",
+      "domain": "exaforce.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Security operations software for investigating alerts and responding to incidents.",
+      "source": "https://exaforce.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ey",
+      "name": "EY",
+      "domain": "ey.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Cyber risk consulting, privacy and compliance support, and managed cybersecurity services.",
+      "source": "https://ey.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "f5",
+      "name": "F5",
+      "domain": "f5.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network",
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "BIG-IP, NGINX, Distributed Cloud WAAP.",
+      "source": "https://f5.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "forcepoint",
+      "name": "Forcepoint",
+      "domain": "forcepoint.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Data Loss Prevention (DLP) & Insider Threat Security.",
+      "source": "https://forcepoint.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "forescout",
+      "name": "Forescout",
+      "domain": "forescout.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Automated Network Access Control & Device Visibility.",
+      "source": "https://docs.forescout.com/Home/Content/eyesight-landing.htm",
+      "locationSource": ""
+    },
+    {
+      "id": "fortinet",
+      "name": "Fortinet",
+      "domain": "fortinet.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "FortiGate NGFW, FortiSASE, SD-WAN, Security Fabric.",
+      "source": "https://fortinet.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "fox-it",
+      "name": "Fox-IT",
+      "domain": "fox-it.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "managed",
+        "operations"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Netherlands",
+      "offering": "Managed services & advisory",
+      "description": "Security testing, incident response, and managed detection services within NCC Group.",
+      "source": "https://www.fox-it.com/nl/wie-wij-zijn/",
+      "locationSource": ""
+    },
+    {
+      "id": "gen-digital",
+      "name": "Gen Digital",
+      "domain": "gendigital.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "north-america",
+        "europe"
+      ],
+      "locations": "United States / Czechia",
+      "offering": "Software",
+      "description": "Norton, Avast, AVG, Avira consumer endpoint suites.",
+      "source": "https://gendigital.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "domain": "cloud.google.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Google SecOps (Chronicle SIEM + Mandiant Threat Intel).",
+      "source": "https://cloud.google.com/security/products/security-operations",
+      "locationSource": ""
+    },
+    {
+      "id": "group-ib",
+      "name": "Group-IB",
+      "domain": "group-ib.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "Singapore",
+      "offering": "Software",
+      "description": "Threat Intelligence, Digital Risk Protection, Fraud Hunting.",
+      "source": "https://www.group-ib.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "hackerone",
+      "name": "HackerOne",
+      "domain": "hackerone.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Marketplace & security services",
+      "description": "Bug Bounty & Vulnerability Disclosure Programs.",
+      "source": "https://hackerone.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "harfanglab",
+      "name": "HarfangLab",
+      "domain": "harfanglab.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Software",
+      "description": "Endpoint detection and response for enterprise and public-sector organizations.",
+      "source": "https://harfanglab.io/",
+      "locationSource": ""
+    },
+    {
+      "id": "hiddenlayer",
+      "name": "HiddenLayer",
+      "domain": "hiddenlayer.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Adversarial ML & AI Model Security.",
+      "source": "https://hiddenlayer.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "huawei",
+      "name": "Huawei",
+      "domain": "huawei.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "China",
+      "offering": "Software",
+      "description": "HiSecEngine NGFW, AirEngine Secure Networking.",
+      "source": "https://e.huawei.com/en/solutions/enterprise-network/security",
+      "locationSource": ""
+    },
+    {
+      "id": "huntress",
+      "name": "Huntress",
+      "domain": "huntress.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Managed services & advisory",
+      "description": "Managed EDR, Managed ITDR, Security Awareness.",
+      "source": "https://huntress.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ibm-security-consulting",
+      "name": "IBM Security & Consulting",
+      "domain": "ibm.com",
+      "kinds": [
+        "software",
+        "service"
+      ],
+      "categories": [
+        "operations",
+        "managed"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software & specialist services",
+      "description": "Cybersecurity software and consulting, with X-Force incident response and threat intelligence.",
+      "source": "https://www.ibm.com/services/security",
+      "locationSource": ""
+    },
+    {
+      "id": "infosys",
+      "name": "Infosys",
+      "domain": "infosys.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "India",
+      "offering": "Managed services & advisory",
+      "description": "Managed cyber defense, identity governance, and cloud security consulting.",
+      "source": "https://infosys.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "intigriti",
+      "name": "Intigriti",
+      "domain": "intigriti.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "appsec"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Belgium",
+      "offering": "Marketplace & security services",
+      "description": "European Crowdsourced Security & Bug Bounty Platform.",
+      "source": "https://www.intigriti.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "kaspersky",
+      "name": "Kaspersky",
+      "domain": "kaspersky.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Russia",
+      "offering": "Software",
+      "description": "Kaspersky Symphony XDR, Endpoint Security.",
+      "source": "https://kaspersky.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "kpmg",
+      "name": "KPMG",
+      "domain": "kpmg.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Cybersecurity strategy, risk, compliance, and response advisory services.",
+      "source": "https://kpmg.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "lacework-forticnapp",
+      "name": "Lacework FortiCNAPP",
+      "domain": "fortinet.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Fortinet cloud-native application protection software built on the Lacework platform.",
+      "source": "https://www.fortinet.com/products/forticnapp",
+      "locationSource": "",
+      "logo": "fortinet"
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security",
+      "domain": "microsoft.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint",
+        "identity",
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Defender for endpoint detection and response, Entra ID for identity, and Sentinel for security operations.",
+      "source": "https://www.microsoft.com/en-us/security",
+      "locationSource": ""
+    },
+    {
+      "id": "mimecast",
+      "name": "Mimecast",
+      "domain": "mimecast.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Software",
+      "description": "Human Risk Management, Cloud Email Security.",
+      "source": "https://mimecast.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "mindgard",
+      "name": "Mindgard",
+      "domain": "mindgard.ai",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Software",
+      "description": "Automated AI Red Teaming & Guardrail Testing.",
+      "source": "https://mindgard.ai/",
+      "locationSource": ""
+    },
+    {
+      "id": "morphisec",
+      "name": "Morphisec",
+      "domain": "morphisec.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Automated Moving Target Defense (AMTD) anti-ransomware.",
+      "source": "https://morphisec.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ncc-group",
+      "name": "NCC Group",
+      "domain": "nccgroup.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Manchester, United Kingdom; Netherlands",
+      "offering": "Security testing & managed services",
+      "description": "Provides penetration testing services for agreed applications, infrastructure, and other systems.",
+      "source": "https://www.nccgroup.com/penetration-testing-services/",
+      "locationSource": "https://www.nccgroup.com/our-office-locations/"
+    },
+    {
+      "id": "netskope",
+      "name": "Netskope",
+      "domain": "netskope.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Netskope One (SSE, CASB, ZTNA, Cloud DLP).",
+      "source": "https://netskope.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "northwave",
+      "name": "Northwave",
+      "domain": "northwave-cybersecurity.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Netherlands",
+      "offering": "Managed services & advisory",
+      "description": "24/7 European SOC, Business-aligned Cyber Risk, IR.",
+      "source": "https://northwave-cybersecurity.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "nozomi-networks",
+      "name": "Nozomi Networks",
+      "domain": "nozominetworks.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "europe",
+        "north-america"
+      ],
+      "locations": "Switzerland / US",
+      "offering": "Software",
+      "description": "OT & IoT Visibility, Anomaly Detection.",
+      "source": "https://nozominetworks.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ntt-data",
+      "name": "NTT DATA",
+      "domain": "nttdata.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "Japan",
+      "offering": "Managed services & advisory",
+      "description": "24/7 Global AI Cyber Defense Centers, Managed SOC.",
+      "source": "https://www.nttdata.com/global/en/services/cybersecurity/secure-business-enablement",
+      "locationSource": ""
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "domain": "okta.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "San Francisco, United States",
+      "offering": "Software",
+      "description": "Provides workforce identity software for single sign-on, multi-factor authentication, and access lifecycle management.",
+      "source": "https://www.okta.com/products/workforce-identity/",
+      "locationSource": "https://www.okta.com/contact/"
+    },
+    {
+      "id": "one-identity",
+      "name": "One Identity",
+      "domain": "oneidentity.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Active Roles, Safeguard PAM.",
+      "source": "https://www.oneidentity.com/products/active-roles/",
+      "locationSource": ""
+    },
+    {
+      "id": "onetrust",
+      "name": "OneTrust",
+      "domain": "onetrust.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "privacy"
+      ],
+      "regions": [
+        "europe",
+        "north-america",
+        "asia-pacific"
+      ],
+      "locations": "Amsterdam, Atlanta, Melbourne",
+      "offering": "Software",
+      "description": "Provides privacy management software for data inventories, privacy assessments, and individual rights requests.",
+      "source": "https://www.onetrust.com/solutions/privacy-automation/",
+      "locationSource": "https://www.onetrust.com/about-us/all-locations/"
+    },
+    {
+      "id": "optiv",
+      "name": "Optiv",
+      "domain": "optiv.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Managed services & advisory",
+      "description": "Architecture Integration, Managed SOC, Advisory.",
+      "source": "https://optiv.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "orange-cyberdefense",
+      "name": "Orange Cyberdefense",
+      "domain": "orangecyberdefense.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Managed services & advisory",
+      "description": "European Threat Intelligence, Managed SOC, Pentesting.",
+      "source": "https://orangecyberdefense.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "orca-security",
+      "name": "Orca Security",
+      "domain": "orca.security",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "Agentless CNAPP, Cloud & AI Workload Security.",
+      "source": "https://orca.security/",
+      "locationSource": ""
+    },
+    {
+      "id": "palo-alto-networks",
+      "name": "Palo Alto Networks",
+      "domain": "paloaltonetworks.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network",
+        "cloud",
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Strata firewalls, Prisma cloud and secure access products, and Cortex security operations software.",
+      "source": "https://paloaltonetworks.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "ping-identity",
+      "name": "Ping Identity",
+      "domain": "pingidentity.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "PingOne, PingFederate (Enterprise Federation & CIAM).",
+      "source": "https://pingidentity.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "proofpoint",
+      "name": "Proofpoint",
+      "domain": "proofpoint.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Email Protection, Insider Threat Management, DLP.",
+      "source": "https://proofpoint.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "pwc",
+      "name": "PwC",
+      "domain": "pwc.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Managed services & advisory",
+      "description": "Cyber risk and compliance consulting, cybersecurity strategy, and incident response services.",
+      "source": "https://pwc.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "qualys",
+      "name": "Qualys",
+      "domain": "qualys.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "vulnerability"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Enterprise TruRisk Platform, Vulnerability Management.",
+      "source": "https://qualys.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "radware",
+      "name": "Radware",
+      "domain": "radware.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Cloud DDoS Protection, WAF, Bot Manager.",
+      "source": "https://radware.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "rapid7",
+      "name": "Rapid7",
+      "domain": "rapid7.com",
+      "kinds": [
+        "software",
+        "service"
+      ],
+      "categories": [
+        "vulnerability",
+        "appsec",
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "Boston, United States",
+      "offering": "Software & managed services",
+      "description": "Offers InsightVM for discovering, prioritizing, and tracking vulnerabilities.",
+      "source": "https://www.rapid7.com/products/insightvm/",
+      "locationSource": "https://www.rapid7.com/contact/"
+    },
+    {
+      "id": "recorded-future",
+      "name": "Recorded Future",
+      "domain": "recordedfuture.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Real-time Threat Intelligence Cloud.",
+      "source": "https://recordedfuture.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "rohde-schwarz-cybersecurity",
+      "name": "Rohde & Schwarz Cybersecurity",
+      "domain": "rohde-schwarz.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Germany",
+      "offering": "Software",
+      "description": "High-assurance Network Encryption, WAF, Trusted VPNs.",
+      "source": "https://www.rohde-schwarz.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "rubrik",
+      "name": "Rubrik",
+      "domain": "rubrik.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security",
+        "recovery"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Rubrik Security Cloud (Zero Trust Data Backup & Recovery).",
+      "source": "https://rubrik.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "sailpoint",
+      "name": "SailPoint",
+      "domain": "sailpoint.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Identity Security Cloud (IGA), Access Governance.",
+      "source": "https://sailpoint.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "sangfor-technologies",
+      "name": "Sangfor Technologies",
+      "domain": "sangfor.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "China",
+      "offering": "Software",
+      "description": "NGAF Firewalls, Internet Access Gateway, SD-WAN.",
+      "source": "https://sangfor.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "saviynt",
+      "name": "Saviynt",
+      "domain": "saviynt.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Converged Identity Cloud (IGA + PAM).",
+      "source": "https://saviynt.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "secunet",
+      "name": "Secunet",
+      "domain": "secunet.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Germany",
+      "offering": "Managed services & advisory",
+      "description": "SINA High-Security Cryptography, Public Sector Cyber Defense.",
+      "source": "https://secunet.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "securonix",
+      "name": "Securonix",
+      "domain": "securonix.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Unified Defense SIEM & Insider Threat Analytics.",
+      "source": "https://securonix.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "sentinelone",
+      "name": "SentinelOne",
+      "domain": "sentinelone.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Singularity Platform (Autonomous EPP/EDR/XDR).",
+      "source": "https://sentinelone.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "siemens",
+      "name": "Siemens",
+      "domain": "siemens.com",
+      "kinds": [
+        "software",
+        "service"
+      ],
+      "categories": [
+        "industrial"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Germany",
+      "offering": "Software & specialist services",
+      "description": "Industrial Cybersecurity Services & SINEC Security.",
+      "source": "https://www.siemens.com/global/en/products/services/digital-enterprise-services/industrial-security-services.html",
+      "locationSource": ""
+    },
+    {
+      "id": "silverfort",
+      "name": "Silverfort",
+      "domain": "silverfort.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Unified Identity Protection & Non-Human Identity Security.",
+      "source": "https://silverfort.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "snyk",
+      "name": "Snyk",
+      "domain": "snyk.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "appsec"
+      ],
+      "regions": [
+        "europe",
+        "north-america"
+      ],
+      "locations": "United Kingdom / US",
+      "offering": "Software",
+      "description": "Developer Security (SAST, SCA, Container & IaC Security).",
+      "source": "https://snyk.io/",
+      "locationSource": ""
+    },
+    {
+      "id": "sonar",
+      "name": "Sonar",
+      "domain": "sonarsource.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "appsec"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Switzerland",
+      "offering": "Software",
+      "description": "SonarQube (Code Quality & Static Security Analysis).",
+      "source": "https://sonarsource.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "sophos",
+      "name": "Sophos",
+      "domain": "sophos.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "United Kingdom",
+      "offering": "Software",
+      "description": "Intercept X, Sophos XDR.",
+      "source": "https://sophos.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "splunk",
+      "name": "Splunk",
+      "domain": "splunk.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Splunk Enterprise Security (SIEM), Splunk SOAR.",
+      "source": "https://splunk.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "stormshield",
+      "name": "Stormshield",
+      "domain": "stormshield.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Software",
+      "description": "Network firewalls and industrial security gateways.",
+      "source": "https://stormshield.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "symantec",
+      "name": "Symantec (Broadcom)",
+      "domain": "broadcom.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Symantec Endpoint Security Complete.",
+      "source": "https://www.broadcom.com/products/cyber-security",
+      "locationSource": ""
+    },
+    {
+      "id": "sysdig",
+      "name": "Sysdig",
+      "domain": "sysdig.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Runtime Cloud Security, Falco-based Threat Detection.",
+      "source": "https://www.sysdig.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "tcs",
+      "name": "TCS",
+      "domain": "tcs.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "India",
+      "offering": "Managed services & advisory",
+      "description": "Managed cyber defense, identity services, and cloud security consulting.",
+      "source": "https://tcs.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "tenable",
+      "name": "Tenable",
+      "domain": "tenable.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "vulnerability"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Tenable One Exposure Management, Nessus.",
+      "source": "https://tenable.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "thales",
+      "name": "Thales",
+      "domain": "thalesgroup.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Software",
+      "description": "CipherTrust Data Security, Hardware Security Modules (HSM).",
+      "source": "https://cpl.thalesgroup.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "tines",
+      "name": "Tines",
+      "domain": "tines.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "europe",
+        "north-america"
+      ],
+      "locations": "Dublin, Boston",
+      "offering": "Software",
+      "description": "Provides workflow automation software used by security operations teams to connect tools and handle recurring tasks.",
+      "source": "https://www.tines.com/about/",
+      "locationSource": "https://www.tines.com/contact/"
+    },
+    {
+      "id": "torq",
+      "name": "Torq",
+      "domain": "torq.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "Hyperautomation & AI-driven Security Workflows.",
+      "source": "https://torq.io/",
+      "locationSource": ""
+    },
+    {
+      "id": "trellix",
+      "name": "Trellix",
+      "domain": "trellix.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Trellix XDR.",
+      "source": "https://trellix.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "trend-micro",
+      "name": "Trend Micro",
+      "domain": "trendmicro.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "endpoint"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "Japan",
+      "offering": "Software",
+      "description": "Trend Vision One (XDR), Apex One.",
+      "source": "https://trendmicro.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "upwind",
+      "name": "Upwind",
+      "domain": "upwind.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "locations": "Israel / United States",
+      "offering": "Software",
+      "description": "Runtime-first Cloud & AI Agent Security.",
+      "source": "https://upwind.io/",
+      "locationSource": ""
+    },
+    {
+      "id": "vanta",
+      "name": "Vanta",
+      "domain": "vanta.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "compliance"
+      ],
+      "regions": [
+        "europe",
+        "north-america",
+        "asia-pacific"
+      ],
+      "locations": "Dublin, San Francisco, Sydney",
+      "offering": "Software",
+      "description": "Provides compliance automation software for control monitoring, evidence collection, and audit preparation.",
+      "source": "https://www.vanta.com/products/automated-compliance",
+      "locationSource": "https://www.vanta.com/company/about"
+    },
+    {
+      "id": "varonis",
+      "name": "Varonis",
+      "domain": "varonis.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "data-security"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Data Security Platform, Insider Risk & DSPM.",
+      "source": "https://varonis.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "vectra-ai",
+      "name": "Vectra AI",
+      "domain": "vectra.ai",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "operations"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "AI-driven Network & Identity Threat Detection (NDR/ITDR).",
+      "source": "https://vectra.ai/",
+      "locationSource": ""
+    },
+    {
+      "id": "veeam",
+      "name": "Veeam",
+      "domain": "veeam.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "recovery"
+      ],
+      "regions": [
+        "north-america",
+        "europe"
+      ],
+      "locations": "United States / Switzerland",
+      "offering": "Software",
+      "description": "Immutable Backup & Ransomware Recovery.",
+      "source": "https://veeam.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "veracode",
+      "name": "Veracode",
+      "domain": "veracode.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "appsec"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Static/Dynamic AppSec Testing (SAST/DAST).",
+      "source": "https://veracode.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "wallix",
+      "name": "Wallix",
+      "domain": "wallix.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "identity"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "France",
+      "offering": "Software",
+      "description": "Privileged access management and secure remote access.",
+      "source": "https://wallix.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "wipro",
+      "name": "Wipro",
+      "domain": "wipro.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "managed"
+      ],
+      "regions": [
+        "asia-pacific"
+      ],
+      "locations": "India",
+      "offering": "Managed services & advisory",
+      "description": "Cybersecurity consulting and managed services for identity, cloud, and cyber defense.",
+      "source": "https://wipro.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "withsecure",
+      "name": "WithSecure",
+      "domain": "withsecure.com",
+      "kinds": [
+        "software",
+        "service"
+      ],
+      "categories": [
+        "operations",
+        "vulnerability",
+        "endpoint"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Helsinki, Finland",
+      "offering": "Software & managed services",
+      "description": "Offers exposure management and detection and response software alongside co-managed security services.",
+      "source": "https://www.withsecure.com/en/contact-us/",
+      "locationSource": ""
+    },
+    {
+      "id": "wiz",
+      "name": "Wiz",
+      "domain": "wiz.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "europe",
+        "north-america"
+      ],
+      "locations": "Amsterdam, New York",
+      "offering": "Software",
+      "description": "Google Cloud company providing software to identify and prioritize risks across cloud environments.",
+      "source": "https://www.wiz.io/",
+      "locationSource": "https://www.wiz.io/careers"
+    },
+    {
+      "id": "zenity",
+      "name": "Zenity",
+      "domain": "zenity.io",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "cloud"
+      ],
+      "regions": [
+        "middle-east"
+      ],
+      "locations": "Israel",
+      "offering": "Software",
+      "description": "Security & Governance for AI Agents and Low-Code Apps.",
+      "source": "https://zenity.io/",
+      "locationSource": ""
+    },
+    {
+      "id": "zerocopter",
+      "name": "Zerocopter",
+      "domain": "zerocopter.com",
+      "kinds": [
+        "service"
+      ],
+      "categories": [
+        "assurance",
+        "appsec"
+      ],
+      "regions": [
+        "europe"
+      ],
+      "locations": "Netherlands",
+      "offering": "Marketplace & security services",
+      "description": "Coordinated Vulnerability Disclosure & Hacker-Powered Pentests.",
+      "source": "https://zerocopter.com/",
+      "locationSource": ""
+    },
+    {
+      "id": "zscaler",
+      "name": "Zscaler",
+      "domain": "zscaler.com",
+      "kinds": [
+        "software"
+      ],
+      "categories": [
+        "network"
+      ],
+      "regions": [
+        "north-america"
+      ],
+      "locations": "United States",
+      "offering": "Software",
+      "description": "Zero Trust Exchange, ZIA, ZPA (Cloud SSE/ZTNA).",
+      "source": "https://zscaler.com/",
+      "locationSource": ""
+    }
+  ],
+  "filterLabels": {
+    "network": "Network & edge",
+    "endpoint": "Endpoint",
+    "compliance": "Compliance",
+    "cloud": "Cloud & AI",
+    "appsec": "App security",
+    "vulnerability": "Vulnerability",
+    "operations": "SecOps",
+    "privacy": "Privacy",
+    "data-security": "Data & email",
+    "staffing": "Security staffing",
+    "industrial": "Industrial & OT",
+    "managed": "Managed services"
+  }
+}

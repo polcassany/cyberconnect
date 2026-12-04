@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Security Questionnaire Support | Cyber Connect by Station</title>
+  <meta name="description" content="Get help reviewing a customer security questionnaire, matching answers to evidence, and resolving gaps before your deadline. See a sample and request a proposal.">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap bar site-header">
+    <div class="brand-lockup">
+      <a class="brand" href="/" aria-label="Cyber Connect home"><span class="mark" aria-hidden="true">✳</span> Cyber Connect</a>
+      <a class="station-credit" href="/company/"><span>by</span><img src="/station-wordmark-white.svg" width="64" height="15" alt="Station"></a>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#services" class="nav-section">Services</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/providers/">For specialists</a>
+      <a class="button outline" href="#request"><span>Request<span class="nav-proposal-detail"> a proposal</span></span></a>
+    </nav>
+  </header>
+  <main class="wrap guide service-guide" id="main">
+    <p><a href="/#services">All cybersecurity services</a></p>
+    <h1>Customer security questionnaire support</h1>
+    <p class="intro">A customer wants to know how you protect their data. Get help checking which questions you can answer today, what evidence supports those answers, and what your team needs to confirm before the deadline.</p>
+
+    <div class="actions service-actions">
+      <a class="button" href="#request">Request questionnaire support</a>
+      <a class="text-link" href="#sample">See a sample evidence table</a>
+    </div>
+    <dl class="service-offer">
+      <div>
+        <dt>What we scope</dt>
+        <dd>Review an existing draft, map questions to your evidence, or help prepare a draft for your team to approve.</dd>
+      </div>
+      <div>
+        <dt>What you receive</dt>
+        <dd>A list of supported answers, open questions, and owners. Draft responses can be included in the agreed scope.</dd>
+      </div>
+    </dl>
+
+    <div class="service-purchase">
+      <section class="guide-section" id="sample">
+        <h2 id="evidence-title">One question, from evidence to answer</h2>
+        <p>Illustrative example. A customer asks how access is removed when someone leaves.</p>
+        <table class="gap-register" role="table" aria-labelledby="evidence-title">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Evidence on hand</th>
+              <th scope="col" role="columnheader">What’s open</th>
+              <th scope="col" role="columnheader">Next action</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <td role="cell"><span class="register-label" aria-hidden="true">Evidence on hand</span>A written offboarding checklist covers company email and shared drives.</td>
+              <td role="cell"><span class="register-label" aria-hidden="true">What’s open</span>The checklist leaves out the support platform. Its offboarding process still needs confirmation.</td>
+              <td role="cell"><span class="register-label" aria-hidden="true">Next action</span>Ask the support platform owner to confirm who removes access and what record is kept. Update the draft once the owner replies.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="guide-section service-request" id="request" aria-labelledby="request-title">
+        <h2 id="request-title">Request questionnaire support</h2>
+        <p>Tell us what stage you’re at and when the reply is due.</p>
+        <form id="project-form" action="/api/requests" method="post">
+          <p class="preview-note">Local preview. Use sample information. Submissions go to a local inbox.</p>
+          <input id="service" name="service" type="hidden" value="Customer security questionnaire support">
+          <div class="request-field">
+            <label for="stage">Where are you with the questionnaire?</label>
+            <select id="stage" name="stage" required data-brief-label="Questionnaire stage">
+              <option value="">Select an option</option>
+              <option>Just received it</option>
+              <option>Draft answers are ready for review</option>
+              <option>Customer asked a follow-up question</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="response-deadline">Response due (optional)</label>
+            <input id="response-deadline" name="response_deadline" type="date" data-brief-label="Response deadline">
+          </div>
+          <div class="request-field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="request-field">
+            <label for="brief">Anything else we should know? (optional)</label>
+            <textarea id="brief" name="brief" rows="3" maxlength="700" aria-describedby="brief-help"></textarea>
+            <p class="field-help" id="brief-help">An approximate question count or the topics involved will help. Leave out the questionnaire itself, confidential evidence, and personal details. <a href="/privacy/">How we use your information</a></p>
+          </div>
+          <p class="request-accountability">Cyber Connect clarifies your brief. Before you commit, your proposal identifies who you contract with, who reviews delivery, and who handles changes. <a href="/company/#project-arrangement">Who does what</a></p>
+          <button class="button" type="submit">Request a proposal</button>
+          <noscript><p class="field-help">Enable JavaScript to send this preview form.</p></noscript>
+          <p id="status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="guide-section">
+      <h2>Who does what</h2>
+      <p>Cyber Connect helps define the scope. The specialist reviews your responses and evidence and flags open questions. Your team confirms that the answers are accurate and approves the submission to your customer.</p>
+    </section>
+    <section class="guide-section" aria-labelledby="vendor-guide-title">
+      <h2 id="vendor-guide-title">Research vendors</h2>
+      <p>Use the directory to see what firms and software providers offer and check the original sources.</p>
+      <a class="text-link" href="/vendors/?category=compliance&amp;kind=software">Browse compliance software</a>
+    </section>
+    <nav aria-label="Related services">
+      <a href="/services/iso-27001-readiness/">ISO 27001 readiness</a>
+      <a href="/services/identity-access-management/">IAM architecture</a>
+      <a href="/services/penetration-testing/">Penetration testing</a>
+    </nav>
+  </main>
+  <footer class="wrap bar">
+    <span>Cyber Connect is a project by Station.</span>
+    <nav aria-label="Footer"><a href="/company/">Company</a><a href="/privacy/">Privacy</a></nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+/data/*
+!/data/vendors.json
+__pycache__/

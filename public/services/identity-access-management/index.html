@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identity and Access Management Architecture | Cyber Connect</title>
+  <meta name="description" content="Plan who gets access, how it is approved, and when it ends. See a sample IAM architecture and phased rollout.">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap bar site-header">
+    <div class="brand-lockup">
+      <a class="brand" href="/" aria-label="Cyber Connect home"><span class="mark" aria-hidden="true">✳</span> Cyber Connect</a>
+      <a class="station-credit" href="/company/"><span>by</span><img src="/station-wordmark-white.svg" width="64" height="15" alt="Station"></a>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#services" class="nav-section">Services</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/providers/">For specialists</a>
+      <a class="button outline" href="#request"><span>Request<span class="nav-proposal-detail"> a proposal</span></span></a>
+    </nav>
+  </header>
+  <main class="wrap guide service-guide" id="main">
+    <p><a href="/#services">All cybersecurity services</a></p>
+    <h1>Identity and access management architecture</h1>
+    <p class="intro">When someone changes teams, who removes their old permissions? If the answer depends on who remembers to ask, an access design can give each approval and removal a clear owner.</p>
+
+    <div class="actions service-actions">
+      <a class="button" href="#request">Request an access architecture proposal</a>
+      <a class="text-link" href="#sample">See an example deliverable</a>
+    </div>
+
+    <dl class="service-offer">
+      <div>
+        <dt>What we scope</dt>
+        <dd>Review how people get and lose access to your applications. Agree on who approves changes and whether the project includes implementation.</dd>
+      </div>
+      <div>
+        <dt>What you receive</dt>
+        <dd>An access model with a role map, approval owners, and a phased rollout plan.</dd>
+      </div>
+    </dl>
+
+    <div class="service-purchase">
+      <section class="guide-section" id="sample">
+        <p class="service-label">Illustrative deliverable</p>
+        <h2>How an IAM design turns into a rollout</h2>
+        <p>In this example, a company wants one access process across three business applications.</p>
+        <dl class="sample-output">
+          <dt>Target design</dt>
+          <dd>A role change in the HR system updates the worker’s approved access groups in the identity provider. Application owners approve any exceptions.</dd>
+          <dt>Pilot</dt>
+          <dd>Start with one app. Ask the owner to check that a new hire gets the right access, someone changing roles loses their old permissions, and a departing worker’s access is removed.</dd>
+          <dt>Handover</dt>
+          <dd>Leave the team with a role map, named owners, a record of exceptions, and the order in which the other apps should move.</dd>
+        </dl>
+      </section>
+      <section class="guide-section service-request" id="request" aria-labelledby="request-title">
+        <h2 id="request-title">Request an access architecture proposal</h2>
+        <p>Tell us what’s hard to manage today and what you want to change.</p>
+        <form id="project-form" action="/api/requests" method="post">
+          <p class="preview-note">Local preview. Use sample information. Submissions go to a local inbox.</p>
+          <input id="service" name="service" type="hidden" value="IAM architecture">
+          <div class="request-field">
+            <label for="app_count">How many applications are involved?</label>
+            <select id="app_count" name="app_count" data-brief-label="How many applications are involved?" required>
+              <option value="">Select an option</option>
+              <option>One application</option>
+              <option>2–5 applications</option>
+              <option>6 or more applications</option>
+              <option>Still mapping them</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="focus">Where would you start?</label>
+            <select id="focus" name="focus" data-brief-label="Where would you start?" required>
+              <option value="">Select an option</option>
+              <option>Onboarding, role changes, or offboarding</option>
+              <option>Single sign-on or multi-factor authentication</option>
+              <option>Privileged access or approvals</option>
+              <option>Help me identify the first priority</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="support">What kind of support do you need?</label>
+            <select id="support" name="support" data-brief-label="What kind of support do you need?" required>
+              <option value="">Select an option</option>
+              <option>Review and design</option>
+              <option>Design and implementation support</option>
+              <option>Help me decide</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="request-field">
+            <label for="brief">Anything else we should know? (optional)</label>
+            <textarea id="brief" name="brief" rows="3" maxlength="700" aria-describedby="brief-help"></textarea>
+            <p class="field-help" id="brief-help">Include the kinds of applications or sign-in tools in use and any rollout deadline. Leave out credentials, test targets, and personal data about others. <a href="/privacy/">How we use your information</a></p>
+          </div>
+          <p class="request-accountability">Cyber Connect clarifies your brief. Before you commit, your proposal identifies who you contract with, who reviews delivery, and who handles changes. <a href="/company/#project-arrangement">Who does what</a></p>
+          <button class="button" type="submit">Request a proposal</button>
+          <noscript><p class="field-help">Enable JavaScript to send this preview form.</p></noscript>
+          <p id="status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+    </div>
+
+    <section class="guide-section">
+      <h2>Decide what needs to change</h2>
+      <p>Identity and access management (IAM) covers who can sign in, what they can do, and when access ends. An architecture review starts with your critical apps, account types, sign-in tools, and how people get and lose access today.</p>
+      <p>Use an access review if the immediate question is who still needs their permissions. For broader changes, request an architecture and rollout plan. If you also want someone to install and configure the changes, include implementation in the brief.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>Who does what</h2>
+      <p>Cyber Connect is a project by Station. We scope the work with you and propose the specialist. Your proposal identifies the company you contract with and who handles changes or concerns.</p>
+      <p>The independent specialist reviews and designs the access model. Your team brings in system owners and approves permission changes. The proposal sets out who will review the design and which implementation tasks are included.</p>
+      <a class="button" href="#request">Request an IAM proposal</a>
+    </section>
+    <section class="guide-section" aria-labelledby="vendor-guide-title">
+      <h2 id="vendor-guide-title">Research vendors</h2>
+      <p>Use the directory to see what firms and software providers offer and check the original sources.</p>
+      <a class="text-link" href="/vendors/?category=identity&amp;kind=software">Browse identity and access software</a>
+    </section>
+    <nav aria-label="Related services">
+      <a href="/services/security-questionnaire-support/">Security questionnaire support</a>
+      <a href="/services/penetration-testing/">Penetration testing</a>
+      <a href="/services/iso-27001-readiness/">ISO 27001 readiness</a>
+    </nav>
+  </main>
+  <footer class="wrap bar">
+    <span>Cyber Connect is a project by Station.</span>
+    <nav aria-label="Footer"><a href="/company/">Company</a><a href="/privacy/">Privacy</a></nav>
+  </footer>
+</body>
+</html>
