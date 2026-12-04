@@ -5,12 +5,17 @@ from html import escape
 import json
 from pathlib import Path
 import re
+import struct
 from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "public" / "vendors" / "index.html"
 LOGOS = PAGE.parent / "logos"
+# Marks narrower than this are favicon-sized and look soft in a 56px tile, so they fall back to an initial.
+MIN_LOGO_PX = 40
+# Categories shown first in the browse chips: the work Cyber Connect scopes itself.
+CHIP_ORDER = ["assurance", "compliance", "identity", "privacy", "managed"]
 
 
 def replace_region(page, name, content):
@@ -39,21 +44,30 @@ def official_link(label, url, name):
     )
 
 
-def entry_html(entry, categories, regions):
+def png_width(path):
+    header = path.read_bytes()[:24]
+    if header[:8] != b"\x89PNG\r\n\x1a\n":
+        return 0
+    return struct.unpack(">I", header[16:20])[0]
+
+
+def entry_html(entry, categories, filter_labels, regions):
     slug = entry["id"]
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
         raise ValueError(f"Invalid vendor ID: {slug}")
     name = escape(entry["name"])
-    labels = " · ".join(categories[key] for key in entry["categories"])
+    topic_labels = [filter_labels.get(key, categories[key]) for key in entry["categories"]]
+    topic_tags = "".join(f"<span>{escape(label)}</span>" for label in topic_labels)
     geography = ", ".join(regions[key] for key in entry["regions"])
     kinds = " ".join(entry["kinds"])
     topics = " ".join(entry["categories"])
     areas = " ".join(entry["regions"])
 
-    logo = LOGOS / f'{entry.get("logo", slug)}.png'
-    if logo.is_file():
+    logo_name = entry.get("logo", slug)
+    logo = LOGOS / f"{logo_name}.png" if logo_name else None
+    if logo and logo.is_file() and png_width(logo) >= MIN_LOGO_PX:
         mark = (
-            f'<img src="/vendors/logos/{escape(logo.name)}" alt="" width="34" height="34" '
+            f'<img src="/vendors/logos/{escape(logo.name)}" alt="" width="40" height="40" '
             'loading="lazy" decoding="async">'
         )
     else:
@@ -67,19 +81,39 @@ def entry_html(entry, categories, regions):
             <div class="vendor-entry-main">
               <div class="vendor-identity">
                 <div class="vendor-mark">{mark}</div>
-                <h3>{name}</h3>
+                <div>
+                  <h3>{name}</h3>
+                  <dl class="vendor-meta">
+                    <div><dt class="visually-hidden">Offering</dt><dd>{escape(entry["offering"])}</dd></div>
+                    <div><dt class="visually-hidden">Listed locations</dt><dd>{escape(entry["locations"])}</dd></div>
+                  </dl>
+                </div>
               </div>
-              <p>{escape(entry["description"])}</p>
-              <p class="vendor-topics">{escape(labels)}</p>
+              <p class="vendor-desc">{escape(entry["description"])}</p>
+              <p class="vendor-topics">{topic_tags}</p>
             </div>
-            <dl class="vendor-meta">
-              <div><dt>Offering</dt><dd>{escape(entry["offering"])}</dd></div>
-              <div><dt>Listed locations</dt><dd>{escape(entry["locations"])}</dd></div>
-            </dl>
             <div class="vendor-sources">
 {sources}
             </div>
           </li>'''
+
+
+def chips_html(vendors, categories, filter_labels):
+    counts = {key: sum(key in vendor["categories"] for vendor in vendors) for key in categories}
+    order = CHIP_ORDER + sorted(
+        (key for key in categories if key not in CHIP_ORDER),
+        key=lambda key: (-counts[key], key),
+    )
+    chips = [("", "All", len(vendors))] + [
+        (key, filter_labels.get(key, categories[key]), counts[key])
+        for key in order
+        if counts[key]
+    ]
+    return "\n".join(
+        f'        <button type="button" data-category="{escape(key)}" aria-pressed="{"true" if key == "" else "false"}">'
+        f'{escape(label)} <span class="chip-count">{count}</span></button>'
+        for key, label, count in chips
+    )
 
 
 def main():
@@ -97,7 +131,13 @@ def main():
     }))
     page = replace_region(page, "vendor-regions", options(regions))
     page = replace_region(page, "vendor-entries", "\n".join(
-        entry_html(entry, categories, regions) for entry in vendors
+        entry_html(entry, categories, filter_labels, regions) for entry in vendors
+    ))
+    page = replace_region(page, "vendor-shortcuts", chips_html(vendors, categories, filter_labels))
+    used = {key for entry in vendors for key in entry["categories"]}
+    page = replace_region(page, "vendor-stats", (
+        f"<strong>{len(vendors)}</strong> vendors · <strong>{len(used)}</strong> categories · "
+        "alphabetical, not paid"
     ))
     page, count = re.subn(
         r'(<p id="vendor-count" role="status">).*?(</p>)',
