@@ -237,20 +237,50 @@ function enableVendorDirectory() {
   const form = document.querySelector('#vendor-filters');
   if (!form) return;
 
+  document.querySelectorAll('.vendor-mark img').forEach(img => {
+    const useInitial = () => {
+      if (!img.isConnected) return;
+      const name = img.closest('.vendor-entry')?.querySelector('h3')?.textContent || '';
+      const initial = document.createElement('span');
+      initial.setAttribute('aria-hidden', 'true');
+      initial.textContent = name.trim().charAt(0).toUpperCase() || '?';
+      img.replaceWith(initial);
+    };
+    const checkSize = () => {
+      if (img.naturalWidth > 0 && img.naturalWidth < 40) useInitial();
+    };
+    if (img.complete) {
+      if (img.naturalWidth === 0) useInitial();
+      else checkSize();
+    } else {
+      img.addEventListener('error', useInitial);
+      img.addEventListener('load', checkSize);
+    }
+  });
+
   const search = form.elements.namedItem('q');
   const facets = ['kind', 'category', 'region'].map(name => form.elements.namedItem(name));
+  const category = form.elements.namedItem('category');
   const count = document.querySelector('#vendor-count');
   const empty = document.querySelector('#vendor-empty');
   const reset = form.querySelector('button[type="reset"]');
   const more = document.querySelector('#vendor-more');
+  const shortcuts = document.querySelector('#vendor-shortcuts');
+  const chips = shortcuts ? Array.from(shortcuts.querySelectorAll('button[data-category]')) : [];
   const pageSize = 24;
   let visibleLimit = pageSize;
   const normalize = value => value.toLocaleLowerCase('en').normalize('NFD').replace(/\p{M}/gu, '');
   const vendors = Array.from(document.querySelectorAll('#vendor-list > li'), entry => ({
     entry,
     text: normalize([entry.querySelector('.vendor-entry-main').textContent,
-      entry.querySelector('.vendor-meta').textContent, entry.dataset.regionLabel].join(' ')),
+      entry.dataset.regionLabel].join(' ')),
   }));
+
+  function syncChips() {
+    for (const chip of chips) {
+      chip.setAttribute('aria-pressed', String(chip.dataset.category === category.value));
+    }
+  }
 
   function readFacets() {
     const params = new URLSearchParams(location.search);
@@ -307,6 +337,15 @@ function enableVendorDirectory() {
     if (!facets.includes(event.target)) return;
     resetResults();
     updateFacetUrl();
+    syncChips();
+  });
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      category.value = chip.dataset.category;
+      resetResults();
+      updateFacetUrl();
+      syncChips();
+    });
   });
   form.addEventListener('submit', event => event.preventDefault());
   form.addEventListener('reset', event => {
@@ -315,15 +354,19 @@ function enableVendorDirectory() {
     facets.forEach(facet => { facet.value = ''; });
     resetResults();
     updateFacetUrl();
+    syncChips();
     search.focus();
   });
   window.addEventListener('popstate', () => {
     readFacets();
     resetResults();
+    syncChips();
   });
   readFacets();
   applyFilters();
+  syncChips();
   form.hidden = false;
+  if (shortcuts) shortcuts.hidden = false;
 }
 
 enableVendorDirectory();

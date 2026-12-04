@@ -116,7 +116,8 @@
       "offering": "Software",
       "description": "High-Assurance Data Diodes & Cross-Domain Encryption.",
       "source": "https://advenica.com/",
-      "locationSource": ""
+      "locationSource": "",
+      "logo": null
     },
     {
       "id": "ahnlab",
@@ -327,26 +328,6 @@
       "offering": "Managed services & advisory",
       "description": "Managed cybersecurity services and secure connectivity for organizations.",
       "source": "https://business.bt.com/cyber-security/",
-      "locationSource": ""
-    },
-    {
-      "id": "bugcrowd",
-      "name": "Bugcrowd",
-      "domain": "bugcrowd.com",
-      "kinds": [
-        "service"
-      ],
-      "categories": [
-        "assurance",
-        "appsec"
-      ],
-      "regions": [
-        "north-america"
-      ],
-      "locations": "United States",
-      "offering": "Marketplace & security services",
-      "description": "Crowdsourced Penetration Testing & Bug Bounty.",
-      "source": "https://bugcrowd.com/",
       "locationSource": ""
     },
     {
@@ -969,45 +950,6 @@
       "locationSource": ""
     },
     {
-      "id": "group-ib",
-      "name": "Group-IB",
-      "domain": "group-ib.com",
-      "kinds": [
-        "software"
-      ],
-      "categories": [
-        "operations"
-      ],
-      "regions": [
-        "asia-pacific"
-      ],
-      "locations": "Singapore",
-      "offering": "Software",
-      "description": "Threat Intelligence, Digital Risk Protection, Fraud Hunting.",
-      "source": "https://www.group-ib.com/",
-      "locationSource": ""
-    },
-    {
-      "id": "hackerone",
-      "name": "HackerOne",
-      "domain": "hackerone.com",
-      "kinds": [
-        "service"
-      ],
-      "categories": [
-        "assurance",
-        "appsec"
-      ],
-      "regions": [
-        "north-america"
-      ],
-      "locations": "United States",
-      "offering": "Marketplace & security services",
-      "description": "Bug Bounty & Vulnerability Disclosure Programs.",
-      "source": "https://hackerone.com/",
-      "locationSource": ""
-    },
-    {
       "id": "harfanglab",
       "name": "HarfangLab",
       "domain": "harfanglab.io",
@@ -1043,25 +985,6 @@
       "offering": "Software",
       "description": "Adversarial ML & AI Model Security.",
       "source": "https://hiddenlayer.com/",
-      "locationSource": ""
-    },
-    {
-      "id": "huawei",
-      "name": "Huawei",
-      "domain": "huawei.com",
-      "kinds": [
-        "software"
-      ],
-      "categories": [
-        "network"
-      ],
-      "regions": [
-        "asia-pacific"
-      ],
-      "locations": "China",
-      "offering": "Software",
-      "description": "HiSecEngine NGFW, AirEngine Secure Networking.",
-      "source": "https://e.huawei.com/en/solutions/enterprise-network/security",
       "locationSource": ""
     },
     {
@@ -1124,45 +1047,6 @@
       "locationSource": ""
     },
     {
-      "id": "intigriti",
-      "name": "Intigriti",
-      "domain": "intigriti.com",
-      "kinds": [
-        "service"
-      ],
-      "categories": [
-        "assurance",
-        "appsec"
-      ],
-      "regions": [
-        "europe"
-      ],
-      "locations": "Belgium",
-      "offering": "Marketplace & security services",
-      "description": "European Crowdsourced Security & Bug Bounty Platform.",
-      "source": "https://www.intigriti.com/",
-      "locationSource": ""
-    },
-    {
-      "id": "kaspersky",
-      "name": "Kaspersky",
-      "domain": "kaspersky.com",
-      "kinds": [
-        "software"
-      ],
-      "categories": [
-        "endpoint"
-      ],
-      "regions": [
-        "europe"
-      ],
-      "locations": "Russia",
-      "offering": "Software",
-      "description": "Kaspersky Symphony XDR, Endpoint Security.",
-      "source": "https://kaspersky.com/",
-      "locationSource": ""
-    },
-    {
       "id": "kpmg",
       "name": "KPMG",
       "domain": "kpmg.com",
@@ -1198,8 +1082,7 @@
       "offering": "Software",
       "description": "Fortinet cloud-native application protection software built on the Lacework platform.",
       "source": "https://www.fortinet.com/products/forticnapp",
-      "locationSource": "",
-      "logo": "fortinet"
+      "locationSource": ""
     },
     {
       "id": "microsoft-security",
@@ -1706,25 +1589,6 @@
       "offering": "Software",
       "description": "Identity Security Cloud (IGA), Access Governance.",
       "source": "https://sailpoint.com/",
-      "locationSource": ""
-    },
-    {
-      "id": "sangfor-technologies",
-      "name": "Sangfor Technologies",
-      "domain": "sangfor.com",
-      "kinds": [
-        "software"
-      ],
-      "categories": [
-        "network"
-      ],
-      "regions": [
-        "asia-pacific"
-      ],
-      "locations": "China",
-      "offering": "Software",
-      "description": "NGAF Firewalls, Internet Access Gateway, SD-WAN.",
-      "source": "https://sangfor.com/",
       "locationSource": ""
     },
     {
@@ -2326,26 +2190,6 @@
       "offering": "Software",
       "description": "Security & Governance for AI Agents and Low-Code Apps.",
       "source": "https://zenity.io/",
-      "locationSource": ""
-    },
-    {
-      "id": "zerocopter",
-      "name": "Zerocopter",
-      "domain": "zerocopter.com",
-      "kinds": [
-        "service"
-      ],
-      "categories": [
-        "assurance",
-        "appsec"
-      ],
-      "regions": [
-        "europe"
-      ],
-      "locations": "Netherlands",
-      "offering": "Marketplace & security services",
-      "description": "Coordinated Vulnerability Disclosure & Hacker-Powered Pentests.",
-      "source": "https://zerocopter.com/",
       "locationSource": ""
     },
     {
